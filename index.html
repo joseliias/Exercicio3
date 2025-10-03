@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Item</title>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .tarefa {
+            width: 300px;
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .tarefa h3 {
+            margin: 0 0 8px;
+            font-size: 18px;
+            color: #333;
+        }
+
+        .tarefa p {
+            margin: 0 0 12px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* Status base */
+        .status {
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: bold;
+            color: white;
+        }
+
+        /* Status específicos */
+        .status-pendente {
+            background-color: #e74c3c;
+            /* vermelho */
+        }
+
+        .status-progresso {
+            background-color: #f1c40f;
+            /* amarelo */
+            color: #000;
+        }
+
+        .status-concluida {
+            background-color: #2ecc71;
+            /* verde */
+        }
+
+        /* Desafio extra: riscar título concluído */
+        .concluida h3 {
+            text-decoration: line-through;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Tarefa pendente -->
+    <div class="tarefa pendente">
+        <h3>Estudar JavaScript</h3>
+        <p>Implementar funções básicas e manipulação de DOM.</p>
+        <span class="status status-pendente">Pendente</span>
+    </div>
+
+    <!-- Tarefa em progresso -->
+    <div class="tarefa progresso">
+        <h3>Estudar HTML e CSS</h3>
+        <p>Praticar a criação de cards.</p>
+        <span class="status status-progresso">Em Progresso</span>
+    </div>
+
+    <!-- Tarefa concluída -->
+    <div class="tarefa concluida">
+        <h3>Finalizar aula de lógica</h3>
+        <p>Concluir exercícios de operadores lógicos.</p>
+        <span class="status status-concluida">Concluída</span>
+    </div>
+
+</body>
+
+</html>
